@@ -1,5 +1,5 @@
 # Monzer Mohammed 
- **Web Developer | Enterprise Automation | AI Chatbots**     
+ **Web Developer | Enterprise Automation |  Chatbots**     
 
 
 📍 Saudi Arabia
